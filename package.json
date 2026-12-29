@@ -1,0 +1,16 @@
+{
+  "name": "ha-long-bioluminescence",
+  "version": "1.0.0",
+  "description": "Hyperrealistic 3D ocean with planar reflections, Gerstner swells, Ha Long Bay karsts and Maldives bioluminescence.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.19.0",
+    "three": "^0.188.0",
+    "vite": "^8.4.6"
+  }
+}
